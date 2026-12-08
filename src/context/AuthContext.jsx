@@ -6,7 +6,7 @@ const AuthContext = createContext(null)
 export const DEMO_ACCOUNTS = {
   demo1: {
     label: 'Demo User 1',
-    email: 'demo1@fintrack.app',
+    email: 'demoo1@fintrack.app',
   },
   demo2: {
     label: 'Demo User 2',

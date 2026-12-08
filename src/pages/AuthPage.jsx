@@ -229,7 +229,7 @@ function AuthPage() {
         setEmail(fallbackEmail)
         setPassword('')
         toast.info(
-          `Pre-filled ${fallbackEmail}. Enter your Supabase demo password or deploy the demo-login Edge Function for 1-click sign-in.`,
+          `Demo Account Password is 12345678`,
         )
         return
       }
